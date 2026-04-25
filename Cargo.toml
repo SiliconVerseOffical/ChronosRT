@@ -5,7 +5,16 @@ edition = "2021"
 description = "Hard real-time scheduler framework in Rust - nanosecond precision, priority scheduling for industrial systems"
 license = "Apache-2.0"
 
-[dependencies]
+[target.'cfg(windows)'.dependencies.windows-sys]
+version = "0.52.0"
+features = [
+    "Win32_Foundation",
+    "Win32_System_Threading",
+    "Win32_System_WindowsProgramming",
+    "Win32_System_SystemInformation",
+    "Win32_System_Console",
+    "Win32_Media_Multimedia",
+]
 
 [dev-dependencies]
 
