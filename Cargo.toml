@@ -1,0 +1,19 @@
+[package]
+name = "chronos_rt"
+version = "0.1.0"
+edition = "2021"
+description = "Hard real-time scheduler framework in Rust - nanosecond precision, priority scheduling for industrial systems"
+license = "Apache-2.0"
+
+[dependencies]
+
+[dev-dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+
+[profile.dev]
+opt-level = 1
